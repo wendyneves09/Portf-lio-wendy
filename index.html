@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+  </style>
+</head>
+<body>
+
+  <!-- Áudio -->
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>wendyporti</title>
+  <style>
+    body {
+      background-color: #111;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: autor;
+      padding: 0px;
+    }
+
+    button {
+      background-color: #815395;
+      border: none;
+      color: black;
+      padding: 12px 24px;
+      font-size: 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #ff00ff;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <button id="btnMusica">▶️ Tocar Música</button>
+
+  <!-- 🎵 MÚSICA DE FUNDO -->
+  <audio id="musica" loop>
+    <source src="https://orangefreesounds.com/wp-content/uploads/2023/09/Free-electronic-music.mp3" type="audio/mpeg">
+    Seu navegador não suporta áudio.
+  </audio>
+
+  <script>
+    const musica = document.getElementById('musica');
+    const botao = document.getElementById('btnMusica');
+
+    botao.addEventListener('click', () => {
+      if (musica.paused) {
+        musica.play();
+        botao.textContent = '⏸️ Pausar Música';
+      } else {
+        musica.pause();
+        botao.textContent = '▶️ Tocar Música';
+      }
+    });
+  </script>
+
+</body>
+</html>
+
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio Futurista</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1> wendy</h1>
+    <nav>
+      <ul class="menu">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#caracteristicas">Características</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <button id="toggle-theme">🌗</button>
+    </nav>
+  </header>
+  <main> 
+    <section id="sobre" class="secao">
+      <h1>Olá, eu sou <span class="neon">WENDYOLIVRY</span></h1>
+      <img src="foto.png" alt="Foto" class="foto foto-tema" />
+      <p>Desenvolvedora que transforma ideias em experiências digitais <strong>loucas e criativas</strong> 🌀.</p>
+    </section>
+  </style>
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="secao">
+      <h2>Minhas Habilidades</h2>
+      <div class="skills">
+        <div class="skill">💻 HTML5</div>
+        <div class="skill">🎨 CSS3</div>
+        <div class="skill">⚡ JavaScript</div>
+        <div class="skill">🪐 React</div>
+        <div class="skill">🚀 Design Criativo</div>
+      </div>
+    </section>
+    <!-- HOBBIES -->
+    <section id="hobbies" class="secao secao-hobbies">
+  <h2>Hobbies</h2>
+  <ul class="lista-hobbies">
+    <li>🎮 correr  </li>
+    <li>🎧 Produzir música eletrônica</li>
+    <li>📸 Fotografia urbana à noite</li>
+    <li>🌌 Observar o céu com telescópio</li>
+  </ul>
+</section>
+    <!-- CARACTERÍSTICAS -->
+    <section id="caracteristicas" class="secao">
+      <h2>Minhas Características</h2>
+      <div class="skills">
+        <div class="skill">🔥 Criativa</div>
+        <div class="skill">💡 Visionária</div>
+        <div class="skill">🧠 Curiosa</div>
+        <div class="skill">⚡ Enérgica</div>
+        <div class="skill">🤖 Nerd com estilo</div>
+      </div>
+    </section>
+
+    
+    <!-- CONTATO -->
+    <section id="contato" class="secao">
+      <h2>Fale Comigo</h2>
+      <form id="form-contato">
+        <input type="text" name="nome" placeholder="Seu nome" required />
+        <input type="email" name="email" placeholder="Seu e-mail" required />
+        <textarea name="mensagem" placeholder="Sua mensagem" required></textarea>
+        <button type="submit" class="btn-neon">Enviar</button>
+        <p id="confirmacao" class="confirmacao escondido">🚀 Mensagem enviada com sucesso!</p>
+      </form>
+    </section>
+  </main>
+  <body>
+    
+  <footer>
+    <div class="redes">
+      <a href="#">GitHub</a>
+      <a href="#">tiktok</a>
+      <a href="https://www.instagram.com/wendy_olivry?utm_source=qr&igsh=ZnZOZGVtHkZTd1">Instagram</a>
+    </div>
+    <p>&copy; 2025 NeoPortfólio</p>
+  </footer>
+</body>
+</html>
